@@ -1,0 +1,18 @@
+{
+  "name": "sse-stream-lite",
+  "version": "1.0.0",
+  "description": "Parse Server-Sent Events from OpenAI, Anthropic and Gemini streaming APIs. Works with fetch, Node and the browser.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["sse","server-sent-events","stream","llm","openai","anthropic","fetch","ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/sse-stream-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/sse-stream-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/sse-stream-lite/issues" },
+  "engines": { "node": ">=18" }
+}
